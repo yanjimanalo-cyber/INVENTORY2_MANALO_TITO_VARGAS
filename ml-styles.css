@@ -1,0 +1,39 @@
+/*
+ * ml-styles.css
+ * 
+ * Additional CSS for the ML Dashboard (ml_dashboard.php).
+ * Add/paste these styles into your existing styles.css file,
+ * or link this file separately in head.php.
+ */
+
+/* ── ML Segment Badges ─────────────────────────────── */
+/* Used in ml_dashboard.php to color-code customer segments */
+
+.ml-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Frequent Buyer — warm green */
+.badge-high {
+    background-color: #d8f3dc;
+    color: #1b4332;
+}
+
+/* Occasional Buyer — warm amber */
+.badge-mid {
+    background-color: #fff3cd;
+    color: #664d03;
+}
+
+/* New / Rare Buyer — soft blue-grey */
+.badge-low {
+    background-color: #e2eafc;
+    color: #1d3557;
+}
